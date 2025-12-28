@@ -1,0 +1,272 @@
+
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>LogiTrack Pro - Gestion Logistique</title>
+</head>
+<body>
+    <a id="top"></a>
+        
+    <header>
+        <div class="head"> 
+            <h1>LogiTrack Pro</h1>
+            <p>Optimisez vos flux, gagnez en performance</p>
+        </div>
+        <div class="header-right">
+            <button type="button" class="header-cta">Demander un avis</button>
+        
+            <!-- Flip-flop : état -->
+            <input type="checkbox" id="toggle-connexion" hidden>
+
+            <!-- Déclencheur -->
+            <label for="toggle-connexion" class="connexion-trigger"></label>
+        </div>
+    </header>
+
+    <nav>
+        <a href="prototype.html">Accueil</a>
+        <a href="#services">Services</a>
+        <a href="#">Blog</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Bienvenus sur <span class="effet">LogiTrack Pro</span></h1>
+            <p> <marquee >Votre partenaire de confiance pour une gestion logistique efficace et innovante. Suivez, analysez et optimisez vos opérations en temps réel.</marquee></p>
+        
+            <div class="hero-buttons">
+                <a href="inscription" class="btn btn-primary">
+                    <i class="fas fa-user-plus"></i> Commencer l'aventure
+                </a>
+                <a href="trackin_page.html" class="btn btn-secondary">
+                    <i class="fas fa-sign-in-alt"></i> Se connecter
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="features-header">
+                <h2>Pourquoi nous rejoindre ?</h2>
+                <p>Découvrez tous les avantages de nos services</p>
+            </div>
+        <div class="features-grid">
+            
+            <div class="features">
+                <div class="features-icon">
+                    <i class="fas fa-boxes"></i>
+                </div>
+                <h3>Gestion des stocks</h3>
+                <p>Suivi en temps réel et alertes automatiques pour éviter les ruptures.</p>
+            </div>
+            <div class="features">
+                <div class="features-icon">
+                    <i class="fas fa-truck"></i>
+                </div>
+                <h3>Planification des transports</h3>
+                <p>Optimisation des itinéraires pour réduire les coûts et délais.</p>
+            </div>
+            <div class="features">
+                <div class="features-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Suivi des expéditions</h3>
+                <p>Tracking en direct avec notifications pour vos clients.</p>
+            </div>
+            <div class="features">
+                <div class="features-icon">
+                    <i class="fa-solid fa-gauge-high"></i>
+                </div>
+                <h3>Logistique performante</h3>
+                <p>Une chaîne logistique optimisée pour des livraisons rapides et fiables.</p>
+            </div>
+            <div class="features">
+                <div class="features-icon">
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+                <h3>Solutions évolutives</h3>
+                <p>Des solutions flexibles qui évoluent avec vos besoins.</p>
+            </div>
+            <div class="features">
+                <div class="features-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h3>Processus certifié</h3>
+                <p>Une qualité maîtrisée grâce à des procédures certifiées.</p>
+            </div>
+            <div class="features">
+                <div class="features-icon">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+                <h3>Assistance d’experts</h3>
+                <p>Un accompagnement par des experts dédiés à votre réussite.</p>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Section Compétences -->
+    <section class="competences-section">
+        <div class="competences">
+            <h2>la gestion logistique <span class="effet">simplifier</span></h2>
+            <div class="competences-grid">
+                <div class="competence-text">
+                    <h2>L’excellence logistique au service de vos expéditions</h2>
+                    <p>Notre expertise en logistique et en transport de marchandises repose sur des processus rigoureux et une organisation éprouvée. Chaque étape de la chaîne de fret est pensée pour garantir la sécurité, la ponctualité et la traçabilité de vos expéditions, quels que soient les volumes ou les destinations.
+                        <br><br>Grâce à des solutions flexibles et adaptées à vos besoins, nous optimisons les délais de livraison tout en maîtrisant les coûts opérationnels. Nos équipes s’appuient sur des outils performants et des méthodes éprouvées pour assurer une gestion fluide et efficace de vos flux logistiques.
+                        <br><br>En choisissant un partenaire fiable, vous gagnez en sérénité et en efficacité. Nous vous accompagnons durablement dans le développement de vos activités, avec un engagement constant en matière de qualité, de sécurité et de performance.</p>
+                </div>
+                <div class="competence-image">
+                    <img src="https://industrie-innov.fr/wp-content/uploads/2025/10/licence-transport-et-logistique-featured-1024x585.jpg" alt="Illustration des compétences logistiques">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Sections services -->
+    <section class="services" id="services">
+        <h2>Nos services</h2>
+
+        <div class="services-grid">
+
+            <article class="service-card">
+                <i class="fa-solid fa-ship"></i>
+                <h3>Transport maritime</h3>
+                <p>Nous assurons le transport maritime de vos marchandises avec des solutions fiables et adaptées aux expéditions internationales. Nos services garantissent une gestion efficace des flux sur de longues distances, en toute sécurité.</p>
+                <a href="#">→ Read More</a>
+            </article>
+            <article class="service-card">
+                <i class="fa-solid fa-train"></i>
+                <h3>Transport ferroviaire</h3>
+                <p>Le transport ferroviaire constitue une alternative fiable et durable pour l’acheminement de volumes importants. Il permet une gestion optimisée des flux sur de longues distances.</p>
+                <a href="#">→ Read More</a>
+            </article>
+            <article class="service-card">
+                <i class="fa-solid fa-truck"></i>
+                <h3>Transport routier</h3>
+                <p>Grâce à un réseau routier performant, nous assurons la distribution flexible et efficace de vos marchandises. Nos solutions s’adaptent à vos besoins locaux, nationaux et régionaux.</p>
+                <a href="#">→ Read More</a>
+            </article>
+            <article class="service-card">
+                <i class="fa-solid fa-plane"></i>
+                <h3>Transport aérien</h3>
+                <p>Nos solutions de transport aérien répondent aux exigences de rapidité et de fiabilité pour vos envois urgents. Nous optimisons les délais tout en assurant un haut niveau de sécurité.</p>
+                <a href="#">→ Read More</a>
+            </article>
+            <article class="service-card">
+                <i class="fa-solid fa-envelope-open-text"></i>
+                <h3>Services de messagerie</h3>
+                <p>Nos services de messagerie assurent l’envoi rapide et précis de vos colis et documents. Chaque expédition bénéficie d’un suivi rigoureux jusqu’à sa destination.</p>
+                <a href="#">→ Read More</a>
+            </article>
+            <article class="service-card">
+                <i class="fa-solid fa-globe"></i>
+                <h3>Importation et exportation</h3>
+                <p>Nous accompagnons vos opérations d’importation et d’exportation en simplifiant les démarches logistiques. Notre expertise garantit des échanges internationaux fluides et maîtrisés.</p>
+                <a href="#">→ Read More</a>
+            </article>
+            <article class="service-card">
+                <i class="fa-solid fa-life-ring"></i>
+                <h3>Aide et secours</h3>
+                <p>Nous intervenons rapidement pour apporter un soutien logistique lors de situations d’urgence. Nos équipes sont mobilisées pour assurer l’acheminement des ressources essentielles.</p>
+                <a href="#">→ Read More</a>
+            </article>
+            <article class="service-card">
+                <i class="fa-solid fa-diagram-project"></i>
+                <h3>Projets spéciaux</h3>
+                <p>Nous concevons des solutions logistiques sur mesure pour répondre aux projets complexes et hors normes. Chaque projet bénéficie d’une approche personnalisée et rigoureuse.</p>
+                <a href="#">→ Read More</a>
+            </article>
+        </div>
+    </section>
+
+            <!-- Années d'expérience (ajoutée par demande) -->
+        <section class="annees-section">
+            <div class="annees-grid">
+                <div class="annees-image">
+                    <img src="https://www.logisticsmgmt.com/images/uploads/article/LM_2020_Sept_Experience.jpg" alt="Années d'expérience en logistique">
+                </div>
+                <div class="annees-box">
+                    <h3>Années d'expérience</h3>
+                    <p>Plus de 12 années d'accompagnement auprès d'opérateurs logistiques et d'acteurs de la supply chain, avec des projets d'optimisation, d'intégration TMS/WMS et d'amélioration continue.</p>
+                </div>
+            </div>
+        </section>
+
+
+    
+
+     <!-- Module de connexion -->
+    <aside class="connexion-module" aria-labelledby="connexion-title">
+        <h2 id="connexion-title">Connexion</h2>
+
+        <form>
+            <fieldset>
+                <legend>Accès utilisateur</legend>
+
+                <label for="username">Nom d'utilisateur</label>
+                <input type="text" id="username" name="username">
+
+                <label for="password">Mot de passe</label>
+                <input type="password" id="password" name="password">
+
+                <button type="submit">Se connecter</button>
+            </fieldset>
+        </form>
+    </aside>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="brand-logo">
+                    <h2>LogiTrack Pro</h2>
+                    <p>Optimisez vos flux, gagnez en performance</p>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Liens rapides</h4>
+                <ul>
+                    <li><a href="#">Accueil</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contactez-nous</h4>
+                <p><i class="fa-solid fa-location-dot"></i> 123 Rue de la Logistique, 75000 Paris, France</p>
+                <p><i class="fa-solid fa-phone"></i> Téléphone : +33 1 23 45 67 89</p>
+                <p><i class="fa-solid fa-envelope"></i> Email : contact@logitrackpro.fr</p>
+            </div>
+
+            
+
+        </div>
+        <div class="footer-bottom">
+        &copy; 2025 LogiTrack Pro - Tous droits réservés
+        </div>
+    </footer>
+    <a href="#top" class="back-to-top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+</body>
+</html>
+
+
